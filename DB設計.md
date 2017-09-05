@@ -6,7 +6,8 @@
 ・書名　book_name longtext  
 ・コメント　book_comment longtext  
 ・作成時間　created datetime default:now  
-・更新時間　updated datetime  
+・更新時間　updated datetime
+・削除フラグ　del_flg int   
   
 ## メルカリ検索情報テーブル・merukari_rules  
 ・ID　id int pk/autoIncreament  
@@ -17,7 +18,8 @@
 ・発送状況　delivery_id int  
 ・販売状況 sale_status int  
 ・作成時間　created datetime default:now  
-・更新時間　updated datetime  
+・更新時間　updated datetime 
+・削除フラグ　del_flg int    
   
   
 ## フリル検索情報テーブル・merukari_rules（ヤオ）  
@@ -29,7 +31,8 @@
 ・発送状況　delivery_id int  
 ・販売状況 sale_status int  
 ・作成時間　created datetime default:now  
-・更新時間　updated datetime  
+・更新時間　updated datetime    
+・削除フラグ　del_flg int   
   
   
 ## ラクマ検索情報テーブル・merukari_rules（周）  
@@ -42,3 +45,4 @@
 ・販売状況 sale_status int  
 ・作成時間　created datetime default:now  
 ・更新時間　updated datetime  
+・削除フラグ　del_flg int   
