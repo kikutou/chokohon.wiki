@@ -22,7 +22,7 @@
 ・削除フラグ　del_flg　smallint default:0         
   
   
-## フリル検索情報テーブル・merukari_rules（ヤオ）  
+## フリル検索情報テーブル・fril_rules（ヤオ）  
 ・ID　id int pk/autoIncreament  
 ・図書ID　book_id int fk(books.id)  
 ・キーワード　key_words longtext  
