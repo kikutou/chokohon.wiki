@@ -35,7 +35,7 @@
 ・削除フラグ　del_flg　smallint default:0   
   
   
-## ラクマ検索情報テーブル・merukari_rules（周）  
+## ラクマ検索情報テーブル・rakuma_rules（周）  
 ・ID　id int pk/autoIncreament  
 ・図書ID　book_id int fk(books.id)  
 ・キーワード　key_words longtext  
