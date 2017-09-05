@@ -6,7 +6,7 @@
 ・書名　book_name longtext  
 ・コメント　book_comment longtext  
 ・作成時間　created datetime default:now  
-・更新時間　updated datetime
+・更新時間　updated datetime  
 ・削除フラグ　del_flg　smallint default:0  
   
 ## メルカリ検索情報テーブル・merukari_rules  
@@ -18,7 +18,7 @@
 ・発送状況　delivery_id int  
 ・販売状況 sale_status int  
 ・作成時間　created datetime default:now  
-・更新時間　updated datetime 
+・更新時間　updated datetime  
 ・削除フラグ　del_flg　smallint default:0         
   
   
