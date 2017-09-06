@@ -20,7 +20,9 @@
 エンタメ・ホビー/本/資格/検定 　1665  　　
   
 ### ・商品状態 book_status int  
+すべて　　　　　　null  
 新品・未使用のみ　new  
   
 ### ・発送状況　delivery_id int  
- 送料込みのみ  1  
+すべて　　　　　　null   
+送料込みのみ  1  
