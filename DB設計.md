@@ -1,10 +1,11 @@
 # テーブル一覧  
   
-## 図書情報テーブル・books  
+## 図書情報テーブル・books　　 
 ・ID　id int pk/autoIncreament  
 ・ISN　book_isn varchar(20) unique  
+**・Asin　book_asin varchar(20) unique（仕様変更20170906によって、図書情報テーブルにASINコードフィールドを追加する。）**  
 ・書名　book_name longtext  
-・コメント　book_comment longtext  
+・コメント　book_comment longtext    
 ・作成時間　created datetime default:now  
 ・更新時間　updated datetime  
 ・削除フラグ　del_flg　smallint default:0  
