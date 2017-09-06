@@ -26,6 +26,6 @@ URLに反映されているパタメータは「status」
 新品・未使用のみ　new  
   
 ### ・発送状況　delivery_id int  
-URLに反映されているパタメータは「carriage」
+URLに反映されているパタメータは「carriage」  
 すべて　　　　　　null   
 送料込みのみ　　　1    
