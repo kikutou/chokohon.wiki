@@ -50,4 +50,4 @@
 
 DBの構築は完了しました、エクスポートファイルはこちらです。
 
-file:///var/www/html/chukohon/Dump20170907.txt
+
