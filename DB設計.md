@@ -47,3 +47,6 @@
 ・作成時間　created datetime default:now  
 ・更新時間　updated datetime  
 ・削除フラグ　del_flg　smallint default:0  
+
+DBの構築は完了しました、エクスポートファイルはこちらです。
+file:///var/www/html/chukohon/Dump20170907.txt
