@@ -48,6 +48,6 @@
 ・更新時間　updated datetime  
 ・削除フラグ　del_flg　smallint default:0  
 
-DBの構築は完了しました、エクスポートファイルはこちらです。
+
 
 
